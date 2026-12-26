@@ -1,5 +1,11 @@
 # 智能徒步规划技能 (Hiking Planner)
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
@@ -271,3 +277,38 @@ MIT License
 ---
 
 **免责声明**：本技能提供的徒步规划仅供参考，户外活动存在风险，请根据实际情况谨慎决策，确保安全。
+
+---
+
+## English
+
+> **Smart Hiking Route Planner Skill** — recommends trails across China and generates day-by-day itineraries, weather forecasts, smart gear checklists, permit guides, safety warnings, local etiquette notes, and budget estimates based on hiker level, terrain preference, duration, and dates.
+
+### Features
+
+- **Smart route matching**: Suggests 2–3 trails matched to experience level (`Beginner` / `Novice` / `Advanced` / `Expert`), terrain, duration, and season.
+- **Detailed itineraries**: Daily distance, elevation gain, route segments, and camp/lodging recommendations.
+- **Smart packing & water calculators**: Auto-calculates water (`2L/day` + heat/altitude buffers), pack capacity, and sleeping-bag temperature ratings.
+- **Permits, safety & budgets**: Border-pass and ticket requirements, altitude/hypothermia/wildlife warnings, LNT & local etiquette tips, and 3-tier cost estimates.
+- **Community guide integration**: Search pointers for 2bulu, Fooooot, 8264, Mafengwo, and Xiaohongshu.
+
+### Installation
+
+```bash
+# Option 1: via ClawHub
+openclaw skills install hiking-planner
+
+# Option 2: manual install
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/TimCheung-jx/hiking-planner.git
+```
+
+### Usage
+
+Provide your experience level, preferred terrain, trip length, dates, and target region (e.g., Western Sichuan, Yunnan, Tibet, Xinjiang) to receive a structured 11-module hiking plan.
+
+### License & Disclaimer
+
+MIT License · Author: **[TimCheung-jx](https://github.com/TimCheung-jx)**
+
+**Disclaimer**: Outdoor activities carry inherent risks. Plans are for reference only — always verify current trail conditions, weather, and official notices before departing.
