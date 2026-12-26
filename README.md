@@ -6,7 +6,7 @@
 
 ## 中文说明
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
 > 智能徒步规划专家，根据用户级别、路况偏好、天数、日期，提供全国范围内的路线推荐、行程规划、天气预报、智能装备清单、证件办理指南、安全预警及网络攻略整合。
